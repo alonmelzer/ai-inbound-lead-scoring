@@ -6,7 +6,7 @@ An n8n + Claude system that reads my LinkedIn job-alert emails, researches each 
 
 Built by [Alon Melzer](https://www.linkedin.com/in/alon-melzer/), a RevOps leader (Pentera, $10M → $100M+ ARR) · Portfolio: [alonmelzer.github.io](https://alonmelzer.github.io)
 
-![Architecture: the live n8n workflow](images/architecture.png)
+![Architecture: the live n8n workflow](architecture.png)
 
 ## Built with
 - **n8n** workflow automation (self-hosted)
@@ -29,7 +29,7 @@ Built by [Alon Melzer](https://www.linkedin.com/in/alon-melzer/), a RevOps leade
 | 8 | Deliver | One row per job in the pipeline sheet; a daily digest email to me | Human |
 
 ## What I get every morning
-![Daily digest email](images/digest.png)
+![Daily digest email](digest.png)
 
 ## Judgment, not keyword matching
 Taboola's "Revenue Operations Director" alert **pre-scored A** on the title. The agent found and read the full job description. Claude saw that the real job is revenue close, billing and rev rec, a finance role and not RevOps. It scored the job **38 → C, Skip** and wrote down why. A title-only filter would have sent me to apply.
@@ -47,8 +47,8 @@ Taboola's "Revenue Operations Director" alert **pre-scored A** on the title. The
 - **A human approves before anything reaches a person.** The digest goes to me only.
 
 ## Repo contents
-- `workflow/A-job-alert-triage.json` – the n8n workflow export (import via n8n → Import from file)
-- `images/` – architecture and a sample digest
+- `A-job-alert-triage.json` – the n8n workflow export (import via n8n → Import from file)
+- `architecture.png`, `digest.png` – architecture and a sample digest
 
 **Not included, on purpose:** API keys and credentials (n8n never exports them), my CV text (replaced with a placeholder), email content, and my Google Sheet and Gmail label IDs (replaced with placeholders).
 
